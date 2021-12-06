@@ -126,7 +126,7 @@ All tasks described on page Tasks
 
 Simple example
 
-```
+```yaml
 config:
   bin/composer: /usr/local/bin/composer2
 
