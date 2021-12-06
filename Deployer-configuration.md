@@ -75,21 +75,37 @@ hosts:
 `Config` section describe options:
 
   bin/composer - composer version used for build. By default /usr/local/bin/composer can be changed to /usr/local/bin/composer2
+
   bin/php - path to php on server where will be deployed, by default system default php version
+
   artifact_path - Where will be stored artifacts
+
   artifact_file - Artifacts file name
+
   keep_releases - How much artifacts need keep on server
+
   keep_db_backups - How much database backups need keep. 0 - disable backups
+
   magerun_params - magerun2 default options
+
   stage_magerun_params - parameters for magerun db:dump for creating stepped database without customer data etc
+
   db_backup_folder - Where will be stored db backups
+
   stage_base_url - basic url for stage 
+
   protected - protection for deployment, if true you can not deploy to whole project server, if protection enabled only on host then you can not deploy on this host or enviroment
+
   static_deploy_options - options for static content deploy
+
   cache_enabled_caches - what cache type must be enabled
+
   default_timeout - default timeout for composer install
+
   shared_files - array of shared files
+
   shared_dirs - array of shared folders
+
 
 hosts section, define host specific configuration, all configuration from config can be overided in host configuration
 
