@@ -58,3 +58,18 @@ jobs:
             target: ${{ github.event.inputs.stage }}
             slack_channel: '#qlicks-deploy-alerts'
 ```
+
+Configuration options and environments:
+
+COMPOSER_AUTH - Enviroment variable for auth.json, from this environments will be readed composer credentials
+
+SLACK_WEBHOOK_URL - Slack Webhook for sending notifications
+
+SSH_PRIVATE_KEY - private key for connect to server by ssh
+
+task - Tasks what will be run
+
+target - on which server will be run task, for task build hardcoded run only local in GitHub
+
+slack_channel - slack chanel where be written notification
+
