@@ -1,6 +1,6 @@
 Example configuration
 
-```
+```yaml
 name: CD
 
 on:
