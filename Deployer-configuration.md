@@ -29,11 +29,11 @@ config:
     - {{magento_dir}}/app/etc/env.php
     - {{magento_dir}}/app/etc/config.php
   shared_dirs:
-    - {{magento_dir}}/pub/media
-    - {{magento_dir}}/var/log
-    - {{magento_dir}}/var/report
-    - {{magento_dir}}/var/export
-    - {{magento_dir}}/var/session
+    - /pub/media
+    - /var/log
+    - /var/report
+    - /var/export
+    - /var/session
 
 
 hosts:
