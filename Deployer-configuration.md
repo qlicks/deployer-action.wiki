@@ -34,6 +34,10 @@ config:
     - /var/report
     - /var/export
     - /var/session
+  add_shared_dirs:
+    - /var/test
+  add_shared_files:
+    - /var/test.txt
 
 
 hosts:
@@ -102,9 +106,13 @@ hosts:
 
   `default_timeout` - default timeout for composer install
 
-  `shared_files` - array of shared files
+  `shared_files` - array of shared file soverride default
 
-  `shared_dirs` - array of shared folders
+  `shared_dirs` - array of shared folders override default
+
+  `add_shared_dirs` - array of shared folders will be added (not ovverided, default will be saved)
+
+  `add_ shared_files` - array of shared file will be added (not ovverided, default will be saved)
 
 
 hosts section, define host specific configuration, all configuration from config can be overided in host configuration
