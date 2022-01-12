@@ -112,7 +112,7 @@ hosts:
 
   `add_shared_dirs` - array of shared folders will be added (not ovverided, default will be saved)
 
-  `add_ shared_files` - array of shared file will be added (not ovverided, default will be saved)
+  `add_shared_files` - array of shared file will be added (not ovverided, default will be saved)
 
 
 hosts section, define host specific configuration, all configuration from config can be overided in host configuration
