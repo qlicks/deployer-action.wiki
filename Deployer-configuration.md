@@ -113,6 +113,8 @@ hosts:
   `add_shared_dirs` - array of shared folders will be added (not ovverided, default will be saved)
 
   `add_shared_files` - array of shared file will be added (not ovverided, default will be saved)
+  
+  `stage_base_url` - url what will be set in database for stage environment, not work if set in production host environment, can be global or server depending 
 
 
 hosts section, define host specific configuration, all configuration from config can be overided in host configuration
@@ -157,6 +159,7 @@ hosts:
       labels: 
          stage: STAGE
       hostname: example.com
+      stage_base_url: stage.example.com
       remote_user: app
       deploy_path: ~/stage
       port: 22
