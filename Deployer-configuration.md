@@ -11,6 +11,7 @@ config:
   bin/php: /usr/local/bin/php74 
   artifact_path: artifacts
   artifact_file: artifact.tar.gz
+  slack_channel: #some_channel
   keep_releases: 5
   keep_db_backups: 1
   magerun_params: --skip-root-check --root-dir={{release_path}}
@@ -79,6 +80,8 @@ hosts:
 `Config` section describe options:
 
   `bin/composer` - composer version used for build. By default /usr/local/bin/composer can be changed to /usr/local/bin/composer2
+
+  `slack_channel` - slack channel to inform steps
 
   `bin/php` - path to php on server where will be deployed, by default system default php version
 
