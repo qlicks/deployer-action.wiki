@@ -23,6 +23,7 @@ config:
   static_deploy_options: --jobs=4 -f
   cache_enabled_caches: all
   default_timeout: 1200
+  magento_environment: D
   artifact_excludes_file:
     - deploy.php
     - artifacts
@@ -78,6 +79,8 @@ hosts:
 ```
 
 `Config` section describe options:
+
+  `magento_environment` - magento enviroment configuration, can be T(test), D(Development), A(STAGE), P(Production)
 
   `bin/composer` - composer version used for build. By default /usr/local/bin/composer can be changed to /usr/local/bin/composer2
 
